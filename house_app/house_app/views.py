@@ -1,6 +1,6 @@
-from .serializer import  (UserListSerializer,UserDetailSerializer,RegionSerializer,CityListSerializer,CityDetailSerializer,
-                          DistrictSerializer,PropertyListSerializer,PropertyDetailSerializer,PropertyImageSerializer,
-                          ReviewSerializer)
+from .serializers import  (UserListSerializer, UserDetailSerializer, RegionSerializer, CityListSerializer, CityDetailSerializer,
+                           DistrictSerializer, PropertyListSerializer, PropertyDetailSerializer, PropertyImageSerializer,
+                           ReviewSerializer)
 from .models import (User,Region,City,District,Property,PropertyImage,Review)
 
 from rest_framework import viewsets,generics
